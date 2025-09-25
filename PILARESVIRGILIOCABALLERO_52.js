@@ -1,0 +1,1 @@
+var json_PILARESVIRGILIOCABALLERO_52 = {"type":"FeatureCollection","name":"PILARESVIRGILIOCABALLERO_52","features":[{"type":"Feature","properties":{"id":"98","PILARES VC":null},"geometry":{"type":"Point","coordinates":[2795269.522368029225618,833672.722046580514871]}}]}

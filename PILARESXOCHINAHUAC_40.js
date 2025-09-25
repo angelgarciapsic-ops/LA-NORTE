@@ -1,0 +1,1 @@
+var json_PILARESXOCHINAHUAC_40 = {"type":"FeatureCollection","name":"PILARESXOCHINAHUAC_40","features":[{"type":"Feature","properties":{"id":"10","PILARES XO":null},"geometry":{"type":"Point","coordinates":[2794124.912119115237147,837466.268675780622289]}}]}

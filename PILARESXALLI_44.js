@@ -1,0 +1,1 @@
+var json_PILARESXALLI_44 = {"type":"FeatureCollection","name":"PILARESXALLI_44","features":[{"type":"Feature","properties":{"id":"20","PILARES XA":null},"geometry":{"type":"Point","coordinates":[2798123.488477443344891,832512.676648513646796]}}]}
